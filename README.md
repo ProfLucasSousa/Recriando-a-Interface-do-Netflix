@@ -109,7 +109,7 @@ O projeto é totalmente responsivo e se adapta aos seguintes dispositivos:
 
 ## 👨‍💻 Autor
 
-**Lucas Artes**
+**Lucas Silva**
 
 - GitHub: [@luk4rtes](https://github.com/luk4rtes)
 - Projeto: [Recriando-a-Interface-do-Netflix](https://github.com/luk4rtes/Recriando-a-Interface-do-Netflix)
@@ -117,12 +117,6 @@ O projeto é totalmente responsivo e se adapta aos seguintes dispositivos:
 ## 📄 Licença
 
 Este projeto foi desenvolvido para fins educacionais. Todos os direitos de design e marca pertencem à Netflix Inc.
-
-## 🙏 Agradecimentos
-
-- Netflix pela inspiração do design
-- Digital Innovation One (DIO) pelo conteúdo educacional
-- Comunidade de desenvolvedores
 
 ---
 
